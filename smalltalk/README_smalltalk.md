@@ -61,7 +61,6 @@ After launching:
 
 -   A Pharo browser window will open.
 -   The **Playground** should already be open.
--   The **Transcript** should already be open.
 -   All project classes will be visible in the **System Browser**
     (Driver, Ride, Rider, StandardRide, PremiumRide).
 
@@ -69,7 +68,7 @@ After launching:
 
 ### Step 4 -- Open Transcript
 
-1.  Open **Transcript**.
+1.  Open **Transcript** from the top Browse menu.
 2.  Keep the Transcript window open.
 3.  Hit clear button to clear previous output, if it is still there.
 

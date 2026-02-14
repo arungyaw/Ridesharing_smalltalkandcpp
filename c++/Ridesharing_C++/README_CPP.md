@@ -93,7 +93,7 @@ The system models a simplified ride-sharing platform with different ride types, 
 Open a terminal (PowerShell, Command Prompt, or WSL) and run:
 
 ```bash
-git clone https://github.com/arungyaw/ridesharing-smalltalkandcpp.git
+git clone https://github.com/arungyaw/Ridesharing-smalltalkandcpp.git
 ```
 
 

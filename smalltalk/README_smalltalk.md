@@ -26,7 +26,7 @@ Follow the steps below to run the system correctly.
 Open a terminal and run:
 
 ``` bash
-git clone https://github.com/arungyaw/ridesharing-smalltalk.git
+git clone https://github.com/arungyaw/Ridesharing-smalltalkandcpp.git
 ```
 
 This will download the repository to your desktop.

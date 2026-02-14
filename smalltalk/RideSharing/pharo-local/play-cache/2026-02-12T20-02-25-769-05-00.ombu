@@ -1,0 +1,13 @@
+OmEntry {
+	#tags : {
+		#timestamp : DateAndTime [ '2026-02-12T20:18:43.693-05:00' ],
+		#self : OmReference [ '1' ]
+	},
+	#content : '| r1 r2 rides driver rider |\r\rTranscript clear.\r\rr1 := StandardRide new\r    initializeWithID: 101 pickup: \'Downtown\' dropoff: \'Airport\' distance: 12.\r\rr2 := PremiumRide new\r    initializeWithID: 102 pickup: \'Mall\' dropoff: \'Hotel\' distance: 5.\r\rrides := OrderedCollection with: r1 with: r2.\r\r"Polymorphism: same message, different fare implementations"\rrides do: [ :r |\r    Transcript show: r rideDetails; cr; cr ].\r\rdriver := Driver new initializeWithID: 1 name: \'Sam\' rating: 4.9.\rdriver addRide: r1.\rdriver addRide: r2.\rTranscript show: driver getDriverInfo; cr; cr.\r\rrider := Rider new initializeWithID: 501 name: \'Alex\'.\rrider requestRide: r1.\rrider requestRide: r2.\rTranscript show: rider viewRides; cr.\r'
+}OmEntry {
+	#tags : {
+		#timestamp : DateAndTime [ '2026-02-12T22:23:02.414-05:00' ],
+		#self : OmReference [ '2' ]
+	},
+	#content : '| r1 r2 rides driver rider |\r\rTranscript clear.\r\rr1 := StandardRide new\r    initializeWithID: 101 pickup: \'Downtown\' dropoff: \'Airport\' distance: 12.\r\rr2 := PremiumRide new\r    initializeWithID: 102 pickup: \'Mall\' dropoff: \'Hotel\' distance: 5.\r\rrides := OrderedCollection with: r1 with: r2.\r\r"Polymorphism: same message, different fare implementations"\rrides do: [ :r |\r    Transcript show: r rideDetails; cr; cr ].\r\rdriver := Driver new initializeWithID: 1 name: \'Arun\' rating: 4.9.\rdriver addRide: r1.\rdriver addRide: r2.\rTranscript show: driver getDriverInfo; cr; cr.\r\rrider := Rider new initializeWithID: 501 name: \'Alice\'.\rrider requestRide: r1.\rrider requestRide: r2.\rTranscript show: rider viewRides; cr.\r'
+}

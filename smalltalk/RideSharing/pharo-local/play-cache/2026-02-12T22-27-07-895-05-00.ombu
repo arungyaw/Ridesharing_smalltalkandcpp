@@ -1,0 +1,7 @@
+OmEntry {
+	#tags : {
+		#timestamp : DateAndTime [ '2026-02-12T22:27:12.324-05:00' ],
+		#self : OmReference [ '1' ]
+	},
+	#content : '| pkg file |\rpkg := RPackage organizer packageNamed: \'RideSharing\'.\rfile := FileSystem disk workingDirectory / \'RideSharing.st\'.\rfile writeStreamDo: [ :stream | pkg fileOutOn: stream ].\r'
+}

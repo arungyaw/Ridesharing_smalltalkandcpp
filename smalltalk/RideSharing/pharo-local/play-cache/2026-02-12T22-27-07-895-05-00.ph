@@ -1,0 +1,1 @@
+| pkg file |pkg := RPackage organizer packageNamed: 'RideSharing'.file := FileSystem disk workingDirectory / 'RideSharing.st'.file writeStreamDo: [ :stream | pkg fileOutOn: stream ].

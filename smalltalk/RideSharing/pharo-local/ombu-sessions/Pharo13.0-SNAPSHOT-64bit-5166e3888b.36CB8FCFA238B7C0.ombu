@@ -1,0 +1,610 @@
+OmEntry {
+	#tags : {
+		#prior : OmReference [ 'Pharo13.0-SNAPSHOT-64bit-5166e3888b.36CB86232F7BEDC0', '40' ],
+		#self : OmReference [ '1' ]
+	},
+	#content : EpProtocolAddition {
+		#behavior : RGClassDefinition {
+			#annotations : IdentityDictionary {
+				#superclassName : #Object,
+				#traitCompositionSource : '{}',
+				#definitionSource : 'Object << #Rider\r\tslots: { #riderID . #name . #requestedRides };\r\tpackage: \'RideSharing\''
+			},
+			#name : #Rider,
+			#methods : IdentityDictionary { },
+			#protocols : Set [ ],
+			#instanceVariables : OrderedCollection [
+				RGInstanceVariableDefinition {
+					#annotations : IdentityDictionary {
+						#className : #Rider,
+						#isMeta : false
+					},
+					#name : #riderID,
+					#parent : @6
+				},
+				RGInstanceVariableDefinition {
+					#annotations : IdentityDictionary {
+						#className : #Rider,
+						#isMeta : false
+					},
+					#name : #name,
+					#parent : @6
+				},
+				RGInstanceVariableDefinition {
+					#annotations : IdentityDictionary {
+						#className : #Rider,
+						#isMeta : false
+					},
+					#name : #requestedRides,
+					#parent : @6
+				}
+			],
+			#metaClass : RGMetaclassDefinition {
+				#annotations : IdentityDictionary {
+					#traitCompositionSource : '{}',
+					#definitionSource : 'Object class << Rider class\r\tslots: {}'
+				},
+				#name : #'Rider class',
+				#methods : IdentityDictionary { },
+				#protocols : Set [ ],
+				#instanceVariables : OrderedCollection [ ],
+				#baseClass : @6
+			},
+			#comment : RGCommentDefinition {
+				#annotations : IdentityDictionary {
+					#className : #Rider,
+					#isMeta : false
+				},
+				#parent : @6,
+				#content : ''
+			},
+			#classVariables : OrderedCollection [ ],
+			#package : RGPackageDefinition {
+				#name : #RideSharing,
+				#definedClasses : IdentityDictionary { },
+				#definedMethods : IdentityDictionary { },
+				#extensionMethods : IdentityDictionary { }
+			},
+			#packageTag : #Uncategorized,
+			#sharedPools : OrderedCollection [ ]
+		},
+		#protocol : #actions
+	}
+}OmEntry {
+	#tags : {
+		#prior : OmReference [ '1' ],
+		#self : OmReference [ '2' ]
+	},
+	#content : EpMethodModification {
+		#oldMethod : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#className : #Rider,
+				#isMeta : false
+			},
+			#name : #'requestRide:',
+			#protocol : #'as yet unclassified',
+			#sourceCode : 'requestRide: aRide\r    requestedRides add: aRide\r',
+			#stamp : '2026-02-12T20:17:57.802-05:00',
+			#package : #RideSharing
+		},
+		#newMethod : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#className : #Rider,
+				#isMeta : false
+			},
+			#name : #'requestRide:',
+			#protocol : #actions,
+			#sourceCode : 'requestRide: aRide\r    requestedRides add: aRide\r',
+			#stamp : '2026-02-12T20:17:57.802-05:00',
+			#package : #RideSharing
+		}
+	}
+}OmEntry {
+	#tags : {
+		#prior : OmReference [ '2' ],
+		#self : OmReference [ '3' ]
+	},
+	#content : EpMethodModification {
+		#oldMethod : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#className : #Rider,
+				#isMeta : false
+			},
+			#name : #viewRides,
+			#protocol : #'as yet unclassified',
+			#sourceCode : 'viewRides\r    ^ String streamContents: [ :s |\r        s nextPutAll: \'Rider: \'; nextPutAll: name; cr.\r        requestedRides do: [ :r |\r            s nextPutAll: \'---\'; cr.\r            s nextPutAll: r rideDetails; cr; cr ] ]\r',
+			#stamp : '2026-02-12T20:18:08.536-05:00',
+			#package : #RideSharing
+		},
+		#newMethod : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#className : #Rider,
+				#isMeta : false
+			},
+			#name : #viewRides,
+			#protocol : #actions,
+			#sourceCode : 'viewRides\r    ^ String streamContents: [ :s |\r        s nextPutAll: \'Rider: \'; nextPutAll: name; cr.\r        requestedRides do: [ :r |\r            s nextPutAll: \'---\'; cr.\r            s nextPutAll: r rideDetails; cr; cr ] ]\r',
+			#stamp : '2026-02-12T20:18:08.536-05:00',
+			#package : #RideSharing
+		}
+	}
+}OmEntry {
+	#tags : {
+		#prior : OmReference [ '3' ],
+		#self : OmReference [ '4' ]
+	},
+	#content : EpProtocolAddition {
+		#behavior : RGClassDefinition {
+			#annotations : IdentityDictionary {
+				#superclassName : #Object,
+				#traitCompositionSource : '{}',
+				#definitionSource : 'Object << #Driver\r\tslots: { #driverID . #name . #rating . #assignedRides };\r\tpackage: \'RideSharing\''
+			},
+			#name : #Driver,
+			#methods : IdentityDictionary { },
+			#protocols : Set [ ],
+			#instanceVariables : OrderedCollection [
+				RGInstanceVariableDefinition {
+					#annotations : IdentityDictionary {
+						#className : #Driver,
+						#isMeta : false
+					},
+					#name : #driverID,
+					#parent : @6
+				},
+				RGInstanceVariableDefinition {
+					#annotations : IdentityDictionary {
+						#className : #Driver,
+						#isMeta : false
+					},
+					#name : #name,
+					#parent : @6
+				},
+				RGInstanceVariableDefinition {
+					#annotations : IdentityDictionary {
+						#className : #Driver,
+						#isMeta : false
+					},
+					#name : #rating,
+					#parent : @6
+				},
+				RGInstanceVariableDefinition {
+					#annotations : IdentityDictionary {
+						#className : #Driver,
+						#isMeta : false
+					},
+					#name : #assignedRides,
+					#parent : @6
+				}
+			],
+			#metaClass : RGMetaclassDefinition {
+				#annotations : IdentityDictionary {
+					#traitCompositionSource : '{}',
+					#definitionSource : 'Object class << Driver class\r\tslots: {}'
+				},
+				#name : #'Driver class',
+				#methods : IdentityDictionary { },
+				#protocols : Set [ ],
+				#instanceVariables : OrderedCollection [ ],
+				#baseClass : @6
+			},
+			#comment : RGCommentDefinition {
+				#annotations : IdentityDictionary {
+					#className : #Driver,
+					#isMeta : false
+				},
+				#parent : @6,
+				#content : ''
+			},
+			#classVariables : OrderedCollection [ ],
+			#package : RGPackageDefinition {
+				#name : #RideSharing,
+				#definedClasses : IdentityDictionary { },
+				#definedMethods : IdentityDictionary { },
+				#extensionMethods : IdentityDictionary { }
+			},
+			#packageTag : #Uncategorized,
+			#sharedPools : OrderedCollection [ ]
+		},
+		#protocol : #printing
+	}
+}OmEntry {
+	#tags : {
+		#prior : OmReference [ '4' ],
+		#self : OmReference [ '5' ]
+	},
+	#content : EpMethodModification {
+		#oldMethod : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#className : #Driver,
+				#isMeta : false
+			},
+			#name : #getDriverInfo,
+			#protocol : #'as yet unclassified',
+			#sourceCode : 'getDriverInfo\r    ^ String streamContents: [ :s |\r        s\r            nextPutAll: \'DriverID: \'; nextPutAll: driverID asString; cr;\r            nextPutAll: \'Name: \'; nextPutAll: name; cr;\r            nextPutAll: \'Rating: \'; nextPutAll: rating asString; cr;\r            nextPutAll: \'Completed Rides: \'; nextPutAll: assignedRides size asString ]\r',
+			#stamp : '2026-02-12T20:16:46.813-05:00',
+			#package : #RideSharing
+		},
+		#newMethod : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#className : #Driver,
+				#isMeta : false
+			},
+			#name : #getDriverInfo,
+			#protocol : #printing,
+			#sourceCode : 'getDriverInfo\r    ^ String streamContents: [ :s |\r        s\r            nextPutAll: \'DriverID: \'; nextPutAll: driverID asString; cr;\r            nextPutAll: \'Name: \'; nextPutAll: name; cr;\r            nextPutAll: \'Rating: \'; nextPutAll: rating asString; cr;\r            nextPutAll: \'Completed Rides: \'; nextPutAll: assignedRides size asString ]\r',
+			#stamp : '2026-02-12T20:16:46.813-05:00',
+			#package : #RideSharing
+		}
+	}
+}OmEntry {
+	#tags : {
+		#prior : OmReference [ '5' ],
+		#self : OmReference [ '6' ]
+	},
+	#content : EpBehaviorCommentChange {
+		#behavior : RGClassDefinition {
+			#annotations : IdentityDictionary {
+				#superclassName : #Object,
+				#traitCompositionSource : '{}',
+				#definitionSource : 'Object << #Rider\r\tslots: { #riderID . #name . #requestedRides };\r\tpackage: \'RideSharing\''
+			},
+			#name : #Rider,
+			#methods : IdentityDictionary { },
+			#protocols : Set [ ],
+			#instanceVariables : OrderedCollection [
+				RGInstanceVariableDefinition {
+					#annotations : IdentityDictionary {
+						#className : #Rider,
+						#isMeta : false
+					},
+					#name : #riderID,
+					#parent : @6
+				},
+				RGInstanceVariableDefinition {
+					#annotations : IdentityDictionary {
+						#className : #Rider,
+						#isMeta : false
+					},
+					#name : #name,
+					#parent : @6
+				},
+				RGInstanceVariableDefinition {
+					#annotations : IdentityDictionary {
+						#className : #Rider,
+						#isMeta : false
+					},
+					#name : #requestedRides,
+					#parent : @6
+				}
+			],
+			#metaClass : RGMetaclassDefinition {
+				#annotations : IdentityDictionary {
+					#traitCompositionSource : '{}',
+					#definitionSource : 'Object class << Rider class\r\tslots: {}'
+				},
+				#name : #'Rider class',
+				#methods : IdentityDictionary { },
+				#protocols : Set [ ],
+				#instanceVariables : OrderedCollection [ ],
+				#baseClass : @6
+			},
+			#comment : RGCommentDefinition {
+				#annotations : IdentityDictionary {
+					#className : #Rider,
+					#isMeta : false
+				},
+				#parent : @6,
+				#content : 'Rider represents a user who requests rides.\r\rIt maintains a list of requested rides and allows\rviewing ride history.\r',
+				#stamp : '2026-02-12T22:57:46.957-05:00'
+			},
+			#classVariables : OrderedCollection [ ],
+			#package : RGPackageDefinition {
+				#name : #RideSharing,
+				#definedClasses : IdentityDictionary { },
+				#definedMethods : IdentityDictionary { },
+				#extensionMethods : IdentityDictionary { }
+			},
+			#packageTag : #Uncategorized,
+			#sharedPools : OrderedCollection [ ]
+		},
+		#oldComment : '',
+		#newComment : 'Rider represents a user who requests rides.\r\rIt maintains a list of requested rides and allows\rviewing ride history.\r',
+		#oldStamp : '',
+		#newStamp : '2026-02-12T22:57:46.957-05:00'
+	}
+}OmEntry {
+	#tags : {
+		#prior : OmReference [ '6' ],
+		#self : OmReference [ '7' ]
+	},
+	#content : EpBehaviorCommentChange {
+		#behavior : RGClassDefinition {
+			#annotations : IdentityDictionary {
+				#superclassName : #Object,
+				#traitCompositionSource : '{}',
+				#definitionSource : 'Object << #Driver\r\tslots: { #driverID . #name . #rating . #assignedRides };\r\tpackage: \'RideSharing\''
+			},
+			#name : #Driver,
+			#methods : IdentityDictionary { },
+			#protocols : Set [ ],
+			#instanceVariables : OrderedCollection [
+				RGInstanceVariableDefinition {
+					#annotations : IdentityDictionary {
+						#className : #Driver,
+						#isMeta : false
+					},
+					#name : #driverID,
+					#parent : @6
+				},
+				RGInstanceVariableDefinition {
+					#annotations : IdentityDictionary {
+						#className : #Driver,
+						#isMeta : false
+					},
+					#name : #name,
+					#parent : @6
+				},
+				RGInstanceVariableDefinition {
+					#annotations : IdentityDictionary {
+						#className : #Driver,
+						#isMeta : false
+					},
+					#name : #rating,
+					#parent : @6
+				},
+				RGInstanceVariableDefinition {
+					#annotations : IdentityDictionary {
+						#className : #Driver,
+						#isMeta : false
+					},
+					#name : #assignedRides,
+					#parent : @6
+				}
+			],
+			#metaClass : RGMetaclassDefinition {
+				#annotations : IdentityDictionary {
+					#traitCompositionSource : '{}',
+					#definitionSource : 'Object class << Driver class\r\tslots: {}'
+				},
+				#name : #'Driver class',
+				#methods : IdentityDictionary { },
+				#protocols : Set [ ],
+				#instanceVariables : OrderedCollection [ ],
+				#baseClass : @6
+			},
+			#comment : RGCommentDefinition {
+				#annotations : IdentityDictionary {
+					#className : #Driver,
+					#isMeta : false
+				},
+				#parent : @6,
+				#content : 'Driver represents a ride sharing driver.\r\rIt maintains a list of assigned rides and provides\rmethods to add rides and retrieve driver information.\r',
+				#stamp : '2026-02-12T22:58:01.882-05:00'
+			},
+			#classVariables : OrderedCollection [ ],
+			#package : RGPackageDefinition {
+				#name : #RideSharing,
+				#definedClasses : IdentityDictionary { },
+				#definedMethods : IdentityDictionary { },
+				#extensionMethods : IdentityDictionary { }
+			},
+			#packageTag : #Uncategorized,
+			#sharedPools : OrderedCollection [ ]
+		},
+		#oldComment : '',
+		#newComment : 'Driver represents a ride sharing driver.\r\rIt maintains a list of assigned rides and provides\rmethods to add rides and retrieve driver information.\r',
+		#oldStamp : '',
+		#newStamp : '2026-02-12T22:58:01.882-05:00'
+	}
+}OmEntry {
+	#tags : {
+		#prior : OmReference [ '7' ],
+		#self : OmReference [ '8' ]
+	},
+	#content : EpBehaviorCommentChange {
+		#behavior : RGClassDefinition {
+			#annotations : IdentityDictionary {
+				#superclassName : #Ride,
+				#traitCompositionSource : '{}',
+				#definitionSource : 'Ride << #PremiumRide\r\tslots: {};\r\tpackage: \'RideSharing\''
+			},
+			#name : #PremiumRide,
+			#methods : IdentityDictionary { },
+			#protocols : Set [ ],
+			#instanceVariables : OrderedCollection [ ],
+			#metaClass : RGMetaclassDefinition {
+				#annotations : IdentityDictionary {
+					#traitCompositionSource : '{}',
+					#definitionSource : 'Ride class << PremiumRide class\r\tslots: {}'
+				},
+				#name : #'PremiumRide class',
+				#methods : IdentityDictionary { },
+				#protocols : Set [ ],
+				#instanceVariables : OrderedCollection [ ],
+				#baseClass : @6
+			},
+			#comment : RGCommentDefinition {
+				#annotations : IdentityDictionary {
+					#className : #PremiumRide,
+					#isMeta : false
+				},
+				#parent : @6,
+				#content : 'PremiumRide represents a premium ride type.\r\rIt inherits from Ride and overrides the fare method\rto calculate fare using a higher premium rate.\r',
+				#stamp : '2026-02-12T22:58:15.615-05:00'
+			},
+			#classVariables : OrderedCollection [ ],
+			#package : RGPackageDefinition {
+				#name : #RideSharing,
+				#definedClasses : IdentityDictionary { },
+				#definedMethods : IdentityDictionary { },
+				#extensionMethods : IdentityDictionary { }
+			},
+			#packageTag : #Uncategorized,
+			#sharedPools : OrderedCollection [ ]
+		},
+		#oldComment : '',
+		#newComment : 'PremiumRide represents a premium ride type.\r\rIt inherits from Ride and overrides the fare method\rto calculate fare using a higher premium rate.\r',
+		#oldStamp : '',
+		#newStamp : '2026-02-12T22:58:15.615-05:00'
+	}
+}OmEntry {
+	#tags : {
+		#prior : OmReference [ '8' ],
+		#self : OmReference [ '9' ]
+	},
+	#content : EpBehaviorCommentChange {
+		#behavior : RGClassDefinition {
+			#annotations : IdentityDictionary {
+				#superclassName : #Ride,
+				#traitCompositionSource : '{}',
+				#definitionSource : 'Ride << #StandardRide\r\tslots: {};\r\tpackage: \'RideSharing\''
+			},
+			#name : #StandardRide,
+			#methods : IdentityDictionary { },
+			#protocols : Set [ ],
+			#instanceVariables : OrderedCollection [ ],
+			#metaClass : RGMetaclassDefinition {
+				#annotations : IdentityDictionary {
+					#traitCompositionSource : '{}',
+					#definitionSource : 'Ride class << StandardRide class\r\tslots: {}'
+				},
+				#name : #'StandardRide class',
+				#methods : IdentityDictionary { },
+				#protocols : Set [ ],
+				#instanceVariables : OrderedCollection [ ],
+				#baseClass : @6
+			},
+			#comment : RGCommentDefinition {
+				#annotations : IdentityDictionary {
+					#className : #StandardRide,
+					#isMeta : false
+				},
+				#parent : @6,
+				#content : 'StandardRide represents a regular ride type.\r\rIt inherits from Ride and overrides the fare method\rto calculate fare using the standard rate.\r',
+				#stamp : '2026-02-12T22:58:30.046-05:00'
+			},
+			#classVariables : OrderedCollection [ ],
+			#package : RGPackageDefinition {
+				#name : #RideSharing,
+				#definedClasses : IdentityDictionary { },
+				#definedMethods : IdentityDictionary { },
+				#extensionMethods : IdentityDictionary { }
+			},
+			#packageTag : #Uncategorized,
+			#sharedPools : OrderedCollection [ ]
+		},
+		#oldComment : '',
+		#newComment : 'StandardRide represents a regular ride type.\r\rIt inherits from Ride and overrides the fare method\rto calculate fare using the standard rate.\r',
+		#oldStamp : '',
+		#newStamp : '2026-02-12T22:58:30.046-05:00'
+	}
+}OmEntry {
+	#tags : {
+		#prior : OmReference [ '9' ],
+		#self : OmReference [ '10' ]
+	},
+	#content : EpBehaviorCommentChange {
+		#behavior : RGClassDefinition {
+			#annotations : IdentityDictionary {
+				#superclassName : #Object,
+				#traitCompositionSource : '{}',
+				#definitionSource : 'Object << #Ride\r\tslots: { #rideID . #pickupLocation . #dropoffLocation . #distance };\r\tpackage: \'RideSharing\''
+			},
+			#name : #Ride,
+			#methods : IdentityDictionary { },
+			#protocols : Set [ ],
+			#instanceVariables : OrderedCollection [
+				RGInstanceVariableDefinition {
+					#annotations : IdentityDictionary {
+						#className : #Ride,
+						#isMeta : false
+					},
+					#name : #rideID,
+					#parent : @6
+				},
+				RGInstanceVariableDefinition {
+					#annotations : IdentityDictionary {
+						#className : #Ride,
+						#isMeta : false
+					},
+					#name : #pickupLocation,
+					#parent : @6
+				},
+				RGInstanceVariableDefinition {
+					#annotations : IdentityDictionary {
+						#className : #Ride,
+						#isMeta : false
+					},
+					#name : #dropoffLocation,
+					#parent : @6
+				},
+				RGInstanceVariableDefinition {
+					#annotations : IdentityDictionary {
+						#className : #Ride,
+						#isMeta : false
+					},
+					#name : #distance,
+					#parent : @6
+				}
+			],
+			#metaClass : RGMetaclassDefinition {
+				#annotations : IdentityDictionary {
+					#traitCompositionSource : '{}',
+					#definitionSource : 'Object class << Ride class\r\tslots: {}'
+				},
+				#name : #'Ride class',
+				#methods : IdentityDictionary { },
+				#protocols : Set [ ],
+				#instanceVariables : OrderedCollection [ ],
+				#baseClass : @6
+			},
+			#comment : RGCommentDefinition {
+				#annotations : IdentityDictionary {
+					#className : #Ride,
+					#isMeta : false
+				},
+				#parent : @6,
+				#content : 'Ride is an abstract base class representing a generic ride\rin the ride sharing system.\r\rIt stores common ride attributes such as rideID, pickupLocation,\rdropoffLocation, and distance.\r\rSubclasses are responsible for implementing the fare calculation.\r',
+				#stamp : '2026-02-12T22:58:44.773-05:00'
+			},
+			#classVariables : OrderedCollection [ ],
+			#package : RGPackageDefinition {
+				#name : #RideSharing,
+				#definedClasses : IdentityDictionary { },
+				#definedMethods : IdentityDictionary { },
+				#extensionMethods : IdentityDictionary { }
+			},
+			#packageTag : #Uncategorized,
+			#sharedPools : OrderedCollection [ ]
+		},
+		#oldComment : '',
+		#newComment : 'Ride is an abstract base class representing a generic ride\rin the ride sharing system.\r\rIt stores common ride attributes such as rideID, pickupLocation,\rdropoffLocation, and distance.\r\rSubclasses are responsible for implementing the fare calculation.\r',
+		#oldStamp : '',
+		#newStamp : '2026-02-12T22:58:44.773-05:00'
+	}
+}OmEntry {
+	#tags : {
+		#prior : OmReference [ '10' ],
+		#self : OmReference [ '11' ]
+	},
+	#content : EpSessionSnapshot {
+		#imageName : 'C:\\Users\\arung\\Documents\\Pharo\\images\\RideSharing\\RideSharing.image'
+	}
+}OmEntry {
+	#tags : {
+		#prior : OmReference [ '11' ],
+		#self : OmReference [ '12' ]
+	},
+	#content : EpSessionSnapshot {
+		#imageName : 'C:\\Users\\arung\\Documents\\Pharo\\images\\RideSharing\\RideSharing.image'
+	}
+}OmEntry {
+	#tags : {
+		#prior : OmReference [ '12' ],
+		#self : OmReference [ '13' ]
+	},
+	#content : EpSessionSnapshot {
+		#imageName : 'C:\\Users\\arung\\Documents\\Pharo\\images\\RideSharing\\RideSharing.image'
+	}
+}
